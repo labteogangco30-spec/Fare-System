@@ -81,4 +81,15 @@ class Tricycle(Vehicle):
         return f"Tricycle {self.get_plate_number()} | Barangay: {self.__barangay} | Seats: {self.get_capacity()}"
 
 
+
 # ===== Test code (Part 6 only) =====
+
+jeepney = Jeepney("NXT 4521", 22, "Cubao - Quiapo")
+print(jeepney.describe())
+print(f"Jeepney fare, 3 km: {jeepney.compute_fare(3):.2f}")
+print(f"Jeepney fare, 10 km: {jeepney.compute_fare(10):.2f}")
+
+tricycle = Tricycle("TRX 108", 3, "San Isidro")
+print(tricycle.describe())
+print(f"Tricycle fare, 2 km: {tricycle.compute_fare(2):.2f}")
+print(f"Tricycle fare, 5 km: {tricycle.compute_fare(5):.2f}")
